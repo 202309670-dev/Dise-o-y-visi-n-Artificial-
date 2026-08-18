@@ -1,0 +1,7 @@
+x = [0 10 10 0 0];
+y = [0 0 10 10 0];
+
+plot(x, y, 'LineWidth', 2)
+
+axis equal
+grid on
